@@ -5,9 +5,21 @@
   "compatibilityLevel": "JAVA_21",
   "mixins": [
     "CbcBlockBounceMixin",
+    "CbcExplosionEditMixin",
     "CbcFluidBounceMixin",
+    "CbcFluidDragMixin",
+    "CustomDamageCalculatorMixin",
     "DepthChargeMixin",
-    "ShaolibBounceMixin"
+    "DualCannonLifetimeMixin",
+    "DualCannonStateMixin",
+    "ExplosionMixin",
+    "ShaolibBounceMixin",
+    "ShaolibFluidHitMixin",
+    "ShaolibSplashMixin",
+    "ShaolibStepMixin"
+  ],
+  "client": [
+    "ShaolibClientStepMixin"
   ],
   "injectors": { "defaultRequire": 1 }
 }
