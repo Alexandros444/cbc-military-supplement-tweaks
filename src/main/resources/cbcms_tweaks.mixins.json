@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8.5",
+  "package": "dev.cbcmstweaks.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "CbcBlockBounceMixin",
+    "CbcFluidBounceMixin",
+    "DepthChargeMixin",
+    "ShaolibBounceMixin"
+  ],
+  "injectors": { "defaultRequire": 1 }
+}
